@@ -11,4 +11,4 @@
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
 * [Kakapo](https://github.com/devlucky/Kakapo) - Dinamically Mock server behaviors and APIs
-* [HERE WeGo](https://pages.here.com/app/) - Effortless city Navigation
+* [HERE WeGo](https://pages.here.com/app/) - Effortless city navigation
