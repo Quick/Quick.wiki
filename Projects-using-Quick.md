@@ -5,3 +5,4 @@
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
 * [Affecto](https://github.com/affecto/) - Technology consulting
+* [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
