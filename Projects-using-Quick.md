@@ -6,3 +6,4 @@
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
 * [Affecto](https://github.com/affecto/) - Technology consulting
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
+* [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
