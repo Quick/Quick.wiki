@@ -10,6 +10,6 @@
 * [Tropos](http://troposweather.com) - Weather and Forecasts for Humans
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
-* [Kakapo](https://github.com/devlucky/Kakapo) - Dinamically Mock server behaviors and APIs
+* [Kakapo](https://github.com/devlucky/Kakapo) - Dynamically Mock server behaviors and APIs
 * [HERE WeGo](https://pages.here.com/app/) - Effortless city navigation
 * [ConnectSense](https://connectsense.com/smart-outlet) - ConnectSense home automation with Apple HomeKit
