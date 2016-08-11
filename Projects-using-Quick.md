@@ -4,3 +4,4 @@
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
+* [Affecto](http://www.affecto.com)
