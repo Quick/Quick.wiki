@@ -7,6 +7,7 @@
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
+* [Tropos](http://troposweather.com) - Weather and Forecasts for Humans
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
 * [Kakapo](https://github.com/devlucky/Kakapo) - Dinamically Mock server behaviors and APIs
