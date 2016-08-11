@@ -1,6 +1,5 @@
 #### Feel free to add your project here!
 
-* [Project Name](#) - Description ([Preview](#)) 
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
