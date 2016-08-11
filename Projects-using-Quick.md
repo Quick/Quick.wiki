@@ -13,3 +13,4 @@
 * [Kakapo](https://github.com/devlucky/Kakapo) - Dynamically Mock server behaviors and APIs
 * [HERE WeGo](https://pages.here.com/app/) - Effortless city navigation
 * [ConnectSense](https://connectsense.com/smart-outlet) - ConnectSense home automation with Apple HomeKit
+* [Highstreet](http://www.highstreetapp.com) - Online retail app platform
