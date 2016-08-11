@@ -3,3 +3,4 @@
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
+* [theScore](http://mobile.thescore.com) - Sports and eSports Apps
