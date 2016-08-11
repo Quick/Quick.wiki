@@ -3,6 +3,7 @@
 * [Affecto](https://github.com/affecto/) - Technology consulting
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
+* [CocoaPods Default Template](https://github.com/cocoapods/pod-template/) - Quick is the default option for all Swift libraries
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
