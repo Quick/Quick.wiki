@@ -4,6 +4,7 @@
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
 * [CocoaPods Default Template](https://github.com/cocoapods/pod-template/) - Quick is the default option for all Swift libraries
+* [Commandant](https://github.com/Carthage/Commandant) - Type-safe command line argument handling
 * [ConnectSense](https://connectsense.com/smart-outlet) - ConnectSense home automation with Apple HomeKit
 * [HERE WeGo](https://pages.here.com/app/) - Effortless city navigation
 * [Highstreet](http://www.highstreetapp.com) - Online retail app platform
