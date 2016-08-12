@@ -1,3 +1,11 @@
+## Introduction
+
+Many apps use both Quick and Nimble however, as they are not included in the app binary, neither appear in “Top Used Libraries” blog posts. Therefore, it would be greatly appreciated to remind contributors that their efforts are valued by compiling a list of organizations and projects that use them.
+
+Does your organization or project use Quick and Nimble? If yes, please add your project to the list.
+
+## Projects
+
 #### Feel free to add your project here!
 
 * [Affecto](https://github.com/affecto/) - Technology consulting
