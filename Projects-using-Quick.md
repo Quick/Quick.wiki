@@ -23,7 +23,8 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
 * [ReactiveTask](https://github.com/Carthage/ReactiveTask) - Flexible, stream-based abstraction for launching processes
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
+* [theScore](http://mobile.thescore.com) - Sports and eSports Apps
 * [Treatwell](https://www.treatwell.co.uk) - Biggest online marketplace for beauty, hair, wellness and salon treatments in Europe.
 * [Tropos](http://troposweather.com) - Weather and Forecasts for Humans
+* [Wallapop](http://wallapop.com) - Buy & Sell Nearby
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
-* [theScore](http://mobile.thescore.com) - Sports and eSports Apps
