@@ -12,6 +12,7 @@
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
 * [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
+* [ReactiveTask](https://github.com/Carthage/ReactiveTask) - Flexible, stream-based abstraction for launching processes
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
 * [Tropos](http://troposweather.com) - Weather and Forecasts for Humans
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
