@@ -11,6 +11,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Affecto](https://github.com/affecto/) - Technology consulting
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
+* [AirHelp](https://www.airhelp.com) - Get paid when you’re delayed
 * [Carthage](https://github.com/Carthage/Carthage) - A simple, decentralized dependency manager for Cocoa
 * [CocoaPods Default Template](https://github.com/cocoapods/pod-template/) - Quick is the default option for all Swift libraries
 * [Commandant](https://github.com/Carthage/Commandant) - Type-safe command line argument handling
