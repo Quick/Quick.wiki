@@ -30,4 +30,4 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Tropos](http://troposweather.com) - Weather and Forecasts for Humans
 * [Wallapop](http://wallapop.com) - Buy & Sell Nearby
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
-* Aramex (http://www.aramex.com) - Delivery Unlimited
+* [Aramex] (http://www.aramex.com) - Delivery Unlimited
