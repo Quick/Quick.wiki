@@ -13,6 +13,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
 * [AirHelp](https://www.airhelp.com) - Get paid when you’re delayed
 * [Carthage](https://github.com/Carthage/Carthage) - A simple, decentralized dependency manager for Cocoa
+* [Catawiki] (http://www.catawiki.com) - Weekly auctions for special objects
 * [CocoaPods Default Template](https://github.com/cocoapods/pod-template/) - Quick is the default option for all Swift libraries
 * [Commandant](https://github.com/Carthage/Commandant) - Type-safe command line argument handling
 * [ConnectSense](https://connectsense.com/smart-outlet) - ConnectSense home automation with Apple HomeKit
@@ -31,4 +32,3 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Wallapop](http://wallapop.com) - Buy & Sell Nearby
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
 * [Aramex] (http://www.aramex.com) - Delivery Unlimited
-* [Catawiki] (http://www.catawiki.com) - Weekly auctions for special objects
