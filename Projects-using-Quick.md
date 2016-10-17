@@ -31,3 +31,4 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Wallapop](http://wallapop.com) - Buy & Sell Nearby
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
 * [Aramex] (http://www.aramex.com) - Delivery Unlimited
+* [Catawiki] (http://www.catawiki.com) - Weekly auctions for special objects
