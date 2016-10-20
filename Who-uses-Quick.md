@@ -1,4 +1,4 @@
-## Who Uses Quick
+## Who uses Quick
 
 Similar to [Projects using Quick](https://github.com/Quick/Quick/wiki/Projects-using-Quick), it would be nice to hear *why* people use Quick and Nimble. Are there features you love? Are there features that are just okay? Are there some features we have that no one uses?
 
