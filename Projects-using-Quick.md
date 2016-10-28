@@ -33,3 +33,4 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
 * [Aramex](http://www.aramex.com) - Delivery Unlimited
 * [conichi](http://www.conichi.com) - The Hotel App
+* [LineHop](http://linehop.us) - Don't Wait in Line. LineHop.
