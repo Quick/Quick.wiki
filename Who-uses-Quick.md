@@ -10,7 +10,7 @@ For purely positive "testimonials", we would love you to add yourself and answer
 
 ### 1. Quick got me excited about testing
 
-- Willow Bellemore ([@istx25](https://github.com/istx25)), iOS engineer at [Iris Health, Inc](http://getiris.co) and Freelancer
+- Willow Bellemore ([@istx25](https://github.com/istx25)), iOS engineer and Freelancer
 
 >Before I found the Quick community, I *knew of* testing but never *actually* got around to writing tests in my projects. I would always tell myself that I would *write tests later* but that later never came. It was either *too difficult or *too time consuming* to write tests. 
 
