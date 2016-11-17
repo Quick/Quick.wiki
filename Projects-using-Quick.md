@@ -34,3 +34,4 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Aramex](http://www.aramex.com) - Delivery Unlimited
 * [conichi](http://www.conichi.com) - The Hotel App
 * [LineHop](http://linehop.us) - Don't Wait in Line. LineHop.
+* [Runtastic](https://runtastic.com) - Health and Fitness apps
