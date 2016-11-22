@@ -17,3 +17,11 @@ For purely positive "testimonials", we would love you to add yourself and answer
 >Fortunately, when I found Quick, the easy-to-understand documentation got me started with Quick very *quickly* (get it? 💃). Not only that, Quick also helped me learn the important framework-independent principles of testing and writing so called testable code. These learnings have helped me write better code to this day and I use Quick in every new project I start.
 
 >In fact, I was so excited about Quick (and the community) that I joined the core team and now contribute to the English documentation, help answer questions as best I can, and help grow the community around Quick
+
+### 2. I would not write Swift tests without it
+
+- Orta Therox ([@orta](https://github.com/orta)), Engineer at Artsy
+
+> Quick and Nimble are the only way that I write tests for Swift code, they provide a consistent foundation with all of the other testing frameworks we use across different languages and systems. I recommend it as the only way to [pragmatically write tests](https://github.com/orta/pragmatic-testing/) for Swift iOS projects.
+
+> 10/10
