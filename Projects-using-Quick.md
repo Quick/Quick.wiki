@@ -24,6 +24,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
 * [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
 * [ReactiveTask](https://github.com/Carthage/ReactiveTask) - Flexible, stream-based abstraction for launching processes
+* [Scoop](https://itunes.apple.com/us/app/scoop-easy-custom-carpools/id997978145?mt=8) – Easy Custom Carpools
 * [Stitch Fix](https://itunes.apple.com/us/app/stitch-fix-personal-stylist/id1022579925?mt=8) Get hand-picked style delivered to your door, then try everything on at home.
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
