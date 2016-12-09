@@ -17,6 +17,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [CocoaPods Default Template](https://github.com/cocoapods/pod-template/) - Quick is the default option for all Swift libraries
 * [Commandant](https://github.com/Carthage/Commandant) - Type-safe command line argument handling
 * [ConnectSense](https://connectsense.com/smart-outlet) - ConnectSense home automation with Apple HomeKit
+* [DoorDash](https://github.com/doordash/) - Delightful Delivery
 * [HERE WeGo](https://pages.here.com/app/) - Effortless city navigation
 * [Highstreet](http://www.highstreetapp.com) - Online retail app platform
 * [Kakapo](https://github.com/devlucky/Kakapo) - Dynamically Mock server behaviors and APIs
