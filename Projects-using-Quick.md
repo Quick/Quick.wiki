@@ -39,3 +39,4 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Runtastic](https://runtastic.com) - Health and Fitness apps
 * [Treble](https://www.treble.fm) - We connect musicians.
 * [Faro](https://github.com/icapps/ios-faro) - iOS service layer
+* [SmartDeviceLink](https://github.com/smartdevicelink/sdl_ios) - Get your app connected to the 🚙, make your users feel like a 🌟 - smartdevicelink.com
