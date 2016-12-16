@@ -26,6 +26,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
 * [ReactiveTask](https://github.com/Carthage/ReactiveTask) - Flexible, stream-based abstraction for launching processes
 * [Scoop](https://itunes.apple.com/us/app/scoop-easy-custom-carpools/id997978145?mt=8) – Easy Custom Carpools
+* [SmartDeviceLink](https://github.com/smartdevicelink/sdl_ios) - Get your app connected to the 🚙, make your users feel like a 🌟
 * [Stitch Fix](https://itunes.apple.com/us/app/stitch-fix-personal-stylist/id1022579925?mt=8) Get hand-picked style delivered to your door, then try everything on at home.
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
@@ -39,4 +40,3 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Runtastic](https://runtastic.com) - Health and Fitness apps
 * [Treble](https://www.treble.fm) - We connect musicians.
 * [Faro](https://github.com/icapps/ios-faro) - iOS service layer
-* [SmartDeviceLink](https://github.com/smartdevicelink/sdl_ios) - Get your app connected to the 🚙, make your users feel like a 🌟
