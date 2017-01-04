@@ -21,7 +21,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [HERE WeGo](https://pages.here.com/app/) - Effortless city navigation
 * [Highstreet](http://www.highstreetapp.com) - Online retail app platform
 * [Kakapo](https://github.com/devlucky/Kakapo) - Dynamically Mock server behaviors and APIs
-* [Kidfund](https://geo.itunes.apple.com/us/app/kidfund/id1087057529?mt=8&at=11laRZ&ct=afp15 "Kidfund") - Helping you save for your child's future
+* [Kidfund](http://link.kidfund.us/github "Kidfund") - Helping you save for your child's future
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
 * [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
