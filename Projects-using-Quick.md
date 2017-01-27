@@ -42,3 +42,4 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Treble](https://www.treble.fm) - We connect musicians.
 * [Faro](https://github.com/icapps/ios-faro) - iOS service layer
 * [MyHome](https://myhome-automations.com/) - Smart home automation
+* [Raet MyHR](https://raet.com/) - HR app to manage your team, holidays, expenses, ...
