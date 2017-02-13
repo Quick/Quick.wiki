@@ -9,6 +9,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 #### Feel free to add your project here!
 
 * [Affecto](https://github.com/affecto/) - Technology consulting
+* [Aramex](http://www.aramex.com) - Delivery Unlimited
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
 * [AirHelp](https://www.airhelp.com) - Get paid when you’re delayed
@@ -16,32 +17,31 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Catawiki](http://www.catawiki.com) - Weekly auctions for special objects
 * [CocoaPods Default Template](https://github.com/cocoapods/pod-template/) - Quick is the default option for all Swift libraries
 * [Commandant](https://github.com/Carthage/Commandant) - Type-safe command line argument handling
+* [conichi](http://www.conichi.com) - The Hotel App
 * [ConnectSense](https://connectsense.com/smart-outlet) - ConnectSense home automation with Apple HomeKit
 * [DoorDash](https://github.com/doordash/) - Delightful Delivery
+* [Faro](https://github.com/icapps/ios-faro) - iOS service layer
 * [Fishbrain](https://www.fishbrain.com) - Connecting anglers to make fishing dreams come true, today and tomorrow
 * [HERE WeGo](https://pages.here.com/app/) - Effortless city navigation
 * [Highstreet](http://www.highstreetapp.com) - Online retail app platform
 * [Imgur] (https://imgur.com) - The most awesome images on the internet
 * [Kakapo](https://github.com/devlucky/Kakapo) - Dynamically Mock server behaviors and APIs
 * [Kidfund](http://link.kidfund.us/github "Kidfund") - Helping you save for your child's future
+* [LineHop](http://linehop.us) - Don't Wait in Line. LineHop.
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
+* [MyHome](https://myhome-automations.com/) - Smart home automation
+* [Raet MyHR](https://itunes.apple.com/es/app/raet-myhr/id1030315068?l=en&mt=8) - HR app to manage your team, holidays, expenses, ...
 * [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
 * [ReactiveTask](https://github.com/Carthage/ReactiveTask) - Flexible, stream-based abstraction for launching processes
+* [Runtastic](https://runtastic.com) - Health and Fitness apps
 * [Scoop](https://itunes.apple.com/us/app/scoop-easy-custom-carpools/id997978145?mt=8) – Easy Custom Carpools
 * [SmartDeviceLink](https://github.com/smartdevicelink/sdl_ios) - Get your app connected to the 🚙, make your users feel like a 🌟
 * [Stitch Fix](https://itunes.apple.com/us/app/stitch-fix-personal-stylist/id1022579925?mt=8) Get hand-picked style delivered to your door, then try everything on at home.
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
 * [Treatwell](https://www.treatwell.co.uk) - Biggest online marketplace for beauty, hair, wellness and salon treatments in Europe.
+* [Treble](https://www.treble.fm) - We connect musicians.
 * [Tropos](http://troposweather.com) - Weather and Forecasts for Humans
 * [Wallapop](http://wallapop.com) - Buy & Sell Nearby
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
-* [Aramex](http://www.aramex.com) - Delivery Unlimited
-* [conichi](http://www.conichi.com) - The Hotel App
-* [LineHop](http://linehop.us) - Don't Wait in Line. LineHop.
-* [Runtastic](https://runtastic.com) - Health and Fitness apps
-* [Treble](https://www.treble.fm) - We connect musicians.
-* [Faro](https://github.com/icapps/ios-faro) - iOS service layer
-* [MyHome](https://myhome-automations.com/) - Smart home automation
-* [Raet MyHR](https://itunes.apple.com/es/app/raet-myhr/id1030315068?l=en&mt=8) - HR app to manage your team, holidays, expenses, ...
