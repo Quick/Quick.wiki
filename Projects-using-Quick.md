@@ -42,6 +42,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [SmartDeviceLink](https://github.com/smartdevicelink/sdl_ios) - Get your app connected to the 🚙, make your users feel like a 🌟
 * [Stitch Fix](https://itunes.apple.com/us/app/stitch-fix-personal-stylist/id1022579925?mt=8) Get hand-picked style delivered to your door, then try everything on at home.
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
+* [Swinject](https://github.com/Swinject/Swinject) - Dependency injection framework for Swift
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
 * [Treatwell](https://www.treatwell.co.uk) - Biggest online marketplace for beauty, hair, wellness and salon treatments in Europe.
 * [Treble](https://www.treble.fm) - We connect musicians.
