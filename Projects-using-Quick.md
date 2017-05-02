@@ -39,7 +39,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [ReactiveTask](https://github.com/Carthage/ReactiveTask) - Flexible, stream-based abstraction for launching processes
 * [Runtastic](https://runtastic.com) - Health and Fitness apps
 * [Scoop](https://itunes.apple.com/us/app/scoop-easy-custom-carpools/id997978145?mt=8) – Easy Custom Carpools
-* [SmartDeviceLink](https://github.com/smartdevicelink/sdl_ios) - Get your app connected to the 🚙, make your users feel like a 🌟
+* [SmartDeviceLink](https://github.com/smartdevicelink/sdl_ios) - Get your app connected to the <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:72.5% 92.5%;background-size:4100%"></span></span>, make your users feel like a <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:15% 27.5%;background-size:4100%"></span></span>
 * [Stitch Fix](https://itunes.apple.com/us/app/stitch-fix-personal-stylist/id1022579925?mt=8) Get hand-picked style delivered to your door, then try everything on at home.
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
 * [Swinject](https://github.com/Swinject/Swinject) - Dependency injection framework for Swift
@@ -49,3 +49,4 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Tropos](http://troposweather.com) - Weather and Forecasts for Humans
 * [Wallapop](http://wallapop.com) - Buy & Sell Nearby
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
+* [Yroo](http://yroo.com) - Shopping search engine
