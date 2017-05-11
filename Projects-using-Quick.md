@@ -13,6 +13,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
 * [AirHelp](https://www.airhelp.com) - Get paid when you’re delayed
+* [Ask.fm](https://ask.fm) - Social Q&A Network
 * [Carthage](https://github.com/Carthage/Carthage) - A simple, decentralized dependency manager for Cocoa
 * [Catawiki](http://www.catawiki.com) - Weekly auctions for special objects
 * [Chexology](http://coatchex.com/) - CoatChex App
@@ -33,6 +34,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
 * [MyHome](https://myhome-automations.com/) - Smart home automation
+* [Pipedrive](https://www.pipedrive.com) - CRM & pipeline management tool
 * [Pumpkin](https://www.pumpkin-app.com) - P2P Payments
 * [Raet MyHR](https://itunes.apple.com/es/app/raet-myhr/id1030315068?l=en&mt=8) - HR app to manage your team, holidays, expenses, ...
 * [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
