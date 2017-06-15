@@ -35,6 +35,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
 * [MyHome](https://myhome-automations.com/) - Smart home automation
+* [Omada Health](https://github.com/omadahealth/) - Omada is a digital behavior change program.
 * [Pipedrive](https://www.pipedrive.com) - CRM & pipeline management tool
 * [Pumpkin](https://www.pumpkin-app.com) - P2P Payments
 * [Raet MyHR](https://itunes.apple.com/es/app/raet-myhr/id1030315068?l=en&mt=8) - HR app to manage your team, holidays, expenses, ...
