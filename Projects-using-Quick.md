@@ -25,6 +25,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [DoorDash](https://github.com/doordash/) - Delightful Delivery
 * [Faro](https://github.com/icapps/ios-faro) - iOS service layer
 * [Fishbrain](https://www.fishbrain.com) - Connecting anglers to make fishing dreams come true, today and tomorrow
+* [Hepsiburada](https://www.hepsiburada.com) - One of Turkey's biggest e-commerce site. 
 * [HERE WeGo](https://pages.here.com/app/) - Effortless city navigation
 * [Highstreet](http://www.highstreetapp.com) - Online retail app platform
 * [Imgur](https://imgur.com) - The most awesome images on the internet
@@ -54,4 +55,3 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Wallapop](http://wallapop.com) - Buy & Sell Nearby
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
 * [Yroo](http://yroo.com) - Shopping search engine
-* [Hepsiburada](https://www.hepsiburada.com) - One of Turkey's biggest e-commerce site. 
