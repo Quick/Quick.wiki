@@ -22,6 +22,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Commandant](https://github.com/Carthage/Commandant) - Type-safe command line argument handling
 * [conichi](http://www.conichi.com) - The Hotel App
 * [ConnectSense](https://connectsense.com/smart-outlet) - ConnectSense home automation with Apple HomeKit
+* [DocTalk](getdoctalk.com) - Improving the lives of doctors and patients in India!
 * [DoorDash](https://github.com/doordash/) - Delightful Delivery
 * [Faro](https://github.com/icapps/ios-faro) - iOS service layer
 * [Fishbrain](https://www.fishbrain.com) - Connecting anglers to make fishing dreams come true, today and tomorrow
