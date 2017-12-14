@@ -26,6 +26,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [DoorDash](https://github.com/doordash/) - Delightful Delivery
 * [Faro](https://github.com/icapps/ios-faro) - iOS service layer
 * [Fishbrain](https://www.fishbrain.com) - Connecting anglers to make fishing dreams come true, today and tomorrow
+* [GPS Insight](https://www.gpsinsight.com) - GPS based fleet and asset tracking.
 * [Haptik Personal Assistant](https://haptik.ai/) - Your assistant on chat
 * [Harvey](https://github.com/Moya/Harvey) - Network response stubbing library written in Swift.
 * [Hepsiburada](https://www.hepsiburada.com) - One of Turkey's biggest e-commerce site. 
