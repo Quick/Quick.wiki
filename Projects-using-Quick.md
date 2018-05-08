@@ -14,6 +14,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
 * [AirHelp](https://www.airhelp.com) - Get paid when you’re delayed
 * [Ask.fm](https://ask.fm) - Social Q&A Network
+* [Calm](https://www.calm.com) - #1 App for Mindfulness and Meditation
 * [CareZone](https://itunes.apple.com/app/id829841726) - Health info organizer
 * [Carthage](https://github.com/Carthage/Carthage) - A simple, decentralized dependency manager for Cocoa
 * [Catawiki](http://www.catawiki.com) - Weekly auctions for special objects
