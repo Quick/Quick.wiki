@@ -26,6 +26,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [ConnectSense](https://connectsense.com/smart-outlet) - ConnectSense home automation with Apple HomeKit
 * [DocTalk](http://getdoctalk.com) - Improving the lives of doctors and patients in India!
 * [DoorDash](https://github.com/doordash/) - Delightful Delivery
+* [eBay Kleinanzeigen](https://www.ebay-kleinanzeigen.de) - Official application of eBay Kleinanzeigen
 * [Faro](https://github.com/icapps/ios-faro) - iOS service layer
 * [Fishbrain](https://www.fishbrain.com) - Connecting anglers to make fishing dreams come true, today and tomorrow
 * [GPS Insight](https://www.gpsinsight.com) - GPS based fleet and asset tracking.
