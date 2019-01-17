@@ -68,3 +68,4 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Yroo](http://yroo.com) - Shopping search engine
 * [AEP Ohio](https://www.aepohio.com/) - American Electric Power. Pay bill, report outage & more.
 * [Emlaksitem](https://emlaksitem.com) - Real estate and rental marketplace
+* [Kiolyn](https://itunes.apple.com/gb/app/kiolyn/id1248160219?mt=8) - Cloud-based Point of Sales
