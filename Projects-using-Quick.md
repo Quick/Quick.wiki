@@ -32,6 +32,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [GPS Insight](https://www.gpsinsight.com) - GPS based fleet and asset tracking.
 * [Haptik Personal Assistant](https://haptik.ai/) - Your assistant on chat
 * [Harvey](https://github.com/Moya/Harvey) - Network response stubbing library written in Swift.
+* [Headspace](https://www.headspace.com) - The original #1 app for Meditation and mindfulness techniques.
 * [Hepsiburada](https://www.hepsiburada.com) - One of Turkey's biggest e-commerce site. 
 * [HERE WeGo](https://pages.here.com/app/) - Effortless city navigation
 * [Highstreet](http://www.highstreetapp.com) - Online retail app platform
