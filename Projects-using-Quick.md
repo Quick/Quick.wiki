@@ -63,6 +63,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
 * [Treatwell](https://www.treatwell.co.uk) - Biggest online marketplace for beauty, hair, wellness and salon treatments in Europe.
 * [Treble](https://www.treble.fm) - We connect musicians.
+* [Trendyol](https://www.trendyol.com) - E-Commerce app
 * [Tropos](http://troposweather.com) - Weather and Forecasts for Humans
 * [Vinup](http://vinup.co.kr) - Wine SNS Apps
 * [Wallapop](http://wallapop.com) - Buy & Sell Nearby
