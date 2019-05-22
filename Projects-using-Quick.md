@@ -31,7 +31,6 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Fishbrain](https://www.fishbrain.com) - Connecting anglers to make fishing dreams come true, today and tomorrow
 * [FL3XX](https://www.fl3xx.com) - Apps for aviation management and pilots
 * [GPS Insight](https://www.gpsinsight.com) - GPS based fleet and asset tracking.
-* [Haptik Personal Assistant](https://haptik.ai/) - Your assistant on chat
 * [Harvey](https://github.com/Moya/Harvey) - Network response stubbing library written in Swift.
 * [Headspace](https://www.headspace.com) - The original #1 app for Meditation and mindfulness techniques.
 * [Hepsiburada](https://www.hepsiburada.com) - One of Turkey's biggest e-commerce site. 
