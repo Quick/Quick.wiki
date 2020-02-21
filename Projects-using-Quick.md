@@ -24,6 +24,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Commandant](https://github.com/Carthage/Commandant) - Type-safe command line argument handling
 * [conichi](http://www.conichi.com) - The Hotel App
 * [ConnectSense](https://connectsense.com/smart-outlet) - ConnectSense home automation with Apple HomeKit
+* [DeepL](https://www.deepl.com) - Try out the world’s best machine translation.
 * [DocTalk](http://getdoctalk.com) - Improving the lives of doctors and patients in India!
 * [DoorDash](https://github.com/doordash/) - Delightful Delivery
 * [eBay Kleinanzeigen](https://www.ebay-kleinanzeigen.de) - Official application of eBay Kleinanzeigen
