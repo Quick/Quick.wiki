@@ -76,3 +76,4 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Emlaksitem](https://emlaksitem.com) - Real estate and rental marketplace
 * [Kiolyn](https://itunes.apple.com/gb/app/kiolyn/id1248160219?mt=8) - Cloud-based Point of Sales
 * [WebEngage](https://webengage.com/) - Marketing Automation Enterprise
+* [Rakuten SDKs](https://global.rakuten.com/corp/) - BDD tests for Rakuten MTSD's internal and [open source](https://github.com/rakutentech?q=&type=&language=swift) Swift SDKs
