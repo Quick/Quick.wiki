@@ -8,6 +8,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 
 #### Feel free to add your project here!
 
+* [AEP Ohio](https://www.aepohio.com/) - American Electric Power. Pay bill, report outage & more.
 * [Affecto](https://github.com/affecto/) - Technology consulting
 * [Aramex](http://www.aramex.com) - Delivery Unlimited
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
@@ -21,6 +22,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Catawiki](http://www.catawiki.com) - Weekly auctions for special objects
 * [Chexology](http://coatchex.com/) - CoatChex App
 * [CocoaPods Default Template](https://github.com/cocoapods/pod-template/) - Quick is the default option for all Swift libraries
+* [CodableWrappers](https://github.com/GottaGetSwifty/CodableWrappers) - Simplified Serialization with Property Wrappers
 * [Commandant](https://github.com/Carthage/Commandant) - Type-safe command line argument handling
 * [conichi](http://www.conichi.com) - The Hotel App
 * [ConnectSense](https://connectsense.com/smart-outlet) - ConnectSense home automation with Apple HomeKit
@@ -28,6 +30,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [DocTalk](http://getdoctalk.com) - Improving the lives of doctors and patients in India!
 * [DoorDash](https://github.com/doordash/) - Delightful Delivery
 * [eBay Kleinanzeigen](https://www.ebay-kleinanzeigen.de) - Official application of eBay Kleinanzeigen
+* [Emlaksitem](https://emlaksitem.com) - Real estate and rental marketplace
 * [Faro](https://github.com/icapps/ios-faro) - iOS service layer
 * [Fishbrain](https://www.fishbrain.com) - Connecting anglers to make fishing dreams come true, today and tomorrow
 * [FL3XX](https://www.fl3xx.com) - Apps for aviation management and pilots
@@ -43,6 +46,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Joist](https://www.joist.com) - Groceries delivered in an hour
 * [Kakapo](https://github.com/devlucky/Kakapo) - Dynamically Mock server behaviors and APIs
 * [Kidfund](http://link.kidfund.us/github "Kidfund") - Helping you save for your child's future
+* [Kiolyn](https://itunes.apple.com/gb/app/kiolyn/id1248160219?mt=8) - Cloud-based Point of Sales
 * [LineHop](http://linehop.us) - Don't Wait in Line. LineHop.
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
 * [mas](https://github.com/mas-cli/mas) - :package: Mac App Store command line interface
@@ -54,6 +58,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Pipedrive](https://www.pipedrive.com) - CRM & pipeline management tool
 * [Pumpkin](https://www.pumpkin-app.com) - P2P Payments
 * [Raet MyHR](https://itunes.apple.com/es/app/raet-myhr/id1030315068?l=en&mt=8) - HR app to manage your team, holidays, expenses, ...
+* [Rakuten](https://global.rakuten.com/corp/) - BDD tests for Rakuten MTSD's internal and [open source](https://github.com/rakutentech?q=&type=&language=swift) Swift SDKs
 * [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
 * [ReactiveTask](https://github.com/Carthage/ReactiveTask) - Flexible, stream-based abstraction for launching processes
 * [Runtastic](https://runtastic.com) - Health and Fitness apps
@@ -72,10 +77,5 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Vinup](http://vinup.co.kr) - Wine SNS Apps
 * [Wallapop](http://wallapop.com) - Buy & Sell Nearby
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
-* [Yroo](http://yroo.com) - Shopping search engine
-* [AEP Ohio](https://www.aepohio.com/) - American Electric Power. Pay bill, report outage & more.
-* [Emlaksitem](https://emlaksitem.com) - Real estate and rental marketplace
-* [Kiolyn](https://itunes.apple.com/gb/app/kiolyn/id1248160219?mt=8) - Cloud-based Point of Sales
 * [WebEngage](https://webengage.com/) - Marketing Automation Enterprise
-* [Rakuten](https://global.rakuten.com/corp/) - BDD tests for Rakuten MTSD's internal and [open source](https://github.com/rakutentech?q=&type=&language=swift) Swift SDKs
-* [CodableWrappers](https://github.com/GottaGetSwifty/CodableWrappers) - Simplified Serialization with Property Wrappers
+* [Yroo](http://yroo.com) - Shopping search engine
