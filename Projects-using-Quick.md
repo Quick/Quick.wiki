@@ -46,6 +46,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [LineHop](http://linehop.us) - Don't Wait in Line. LineHop.
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
 * [mas](https://github.com/mas-cli/mas) - :package: Mac App Store command line interface
+* [Medium](https://apps.apple.com/us/app/medium/id828256236) - Read and write on Medium.com
 * [Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift
 * [MyDrive](https://mydrivesolutions.com) - MyDrive Solutions Limited
 * [MyHome](https://myhome-automations.com/) - Smart home automation
