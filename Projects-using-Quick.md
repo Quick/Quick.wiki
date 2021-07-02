@@ -78,4 +78,5 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Wallapop](http://wallapop.com) - Buy & Sell Nearby
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
 * [WebEngage](https://webengage.com/) - Marketing Automation Enterprise
+* [Xapo Bank](https://www.xapo.com) - The first bank with regulated Bitcoin access
 * [Yroo](http://yroo.com) - Shopping search engine
