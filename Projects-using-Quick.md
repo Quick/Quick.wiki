@@ -34,6 +34,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Faro](https://github.com/icapps/ios-faro) - iOS service layer
 * [Fishbrain](https://www.fishbrain.com) - Connecting anglers to make fishing dreams come true, today and tomorrow
 * [FL3XX](https://www.fl3xx.com) - Apps for aviation management and pilots
+* [Fundrise](https://www.fundrise.com) - The future of real estate investing
 * [GPS Insight](https://www.gpsinsight.com) - GPS based fleet and asset tracking.
 * [Harvey](https://github.com/Moya/Harvey) - Network response stubbing library written in Swift.
 * [Headspace](https://www.headspace.com) - The original #1 app for Meditation and mindfulness techniques.
