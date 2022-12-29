@@ -1,0 +1,1 @@
+[fastPay](https://www.fastpay.com.tr/) : Dijital Wallet App. Send money via phonenumber, pay your bills, get deposit and more.
