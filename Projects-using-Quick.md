@@ -80,6 +80,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Vinup](http://vinup.co.kr) - Wine SNS Apps
 * [Wallapop](http://wallapop.com) - Buy & Sell Nearby
 * [Watch Chess](http://watchchessapp.com) - The Next Generation of Chess Broadcasting!
+* [Wanted: Jobs & Career](https://itunes.apple.com/app/id1074569961) - Grow your career, your way
 * [WebEngage](https://webengage.com/) - Marketing Automation Enterprise
 * [Xapo Bank](https://www.xapo.com) - The first bank with regulated Bitcoin access
 * [Yroo](http://yroo.com) - Shopping search engine
