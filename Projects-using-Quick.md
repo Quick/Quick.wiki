@@ -69,7 +69,6 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [ShitLib](https://github.com/ShitLib/shitlib-swift) - The only library you hope to remove! This library helps you remember about things done bad.
 * [ShopKeep POS](https://www.shopkeep.com/)
 * [SmartDeviceLink](https://github.com/smartdevicelink/sdl_ios) - Get your app connected to the <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:72.5% 92.5%;background-size:4100%"></span></span>, make your users feel like a <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:15% 27.5%;background-size:4100%"></span></span>
-* [Stitch Fix](https://itunes.apple.com/us/app/stitch-fix-personal-stylist/id1022579925?mt=8) Get hand-picked style delivered to your door, then try everything on at home.
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
 * [Swinject](https://github.com/Swinject/Swinject) - Dependency injection framework for Swift
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
