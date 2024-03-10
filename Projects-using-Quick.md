@@ -44,6 +44,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Highstreet](http://www.highstreetapp.com) - Online retail app platform
 * [Hymns Mobile](https://hymnalappfeedback.wixsite.com/hymns-mobile) - A digital anthology of Christian hymns.
 * [Philips Hue](https://www2.meethue.com) - #1 Smart Lighting
+* [Planeclaim](https://planeclaim.eu/) - Air passenger rights
 * [Imgur](https://imgur.com) - The most awesome images on the internet
 * [Instacart](https://www.instacart.com) - Groceries delivered in an hour
 * [Joist](https://www.joist.com) - Groceries delivered in an hour
