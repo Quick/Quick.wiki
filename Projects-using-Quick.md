@@ -52,7 +52,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Kidfund](http://link.kidfund.us/github "Kidfund") - Helping you save for your child's future
 * [Kiolyn](https://itunes.apple.com/gb/app/kiolyn/id1248160219?mt=8) - Cloud-based Point of Sales
 * [LineHop](http://linehop.us) - Don't Wait in Line. LineHop.
-* [Lost] (https://lo-st.co.il) - Scary Escape Rooms.
+* [Lost](https://lo-st.co.il) - Scary Escape Rooms.
 * [Major League Baseball Advanced Media](http://www.mlbam.com) - HBO Now, MLB, NHL, PGA -- apps and more.
 * [mas](https://github.com/mas-cli/mas) - :package: Mac App Store command line interface
 * [Medium](https://apps.apple.com/us/app/medium/id828256236) - Read and write on Medium.com
