@@ -63,6 +63,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Pipedrive](https://www.pipedrive.com) - CRM & pipeline management tool
 * [Pumpkin](https://www.pumpkin-app.com) - P2P Payments
 * [Raet MyHR](https://itunes.apple.com/es/app/raet-myhr/id1030315068?l=en&mt=8) - HR app to manage your team, holidays, expenses, ...
+* [Rank5Seo](https://rank5seo.com/) - Elevate Your Online Presence with 5-Star Ratings.
 * [Rakuten](https://global.rakuten.com/corp/) - BDD tests for Rakuten MTSD's internal and [open source](https://github.com/rakutentech?q=&type=&language=swift) Swift SDKs
 * [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
 * [ReactiveTask](https://github.com/Carthage/ReactiveTask) - Flexible, stream-based abstraction for launching processes
