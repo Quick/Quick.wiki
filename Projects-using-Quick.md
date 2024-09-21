@@ -47,6 +47,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Planeclaim](https://planeclaim.eu/) - Air passenger rights
 * [Imgur](https://imgur.com) - The most awesome images on the internet
 * [Instacart](https://www.instacart.com) - Groceries delivered in an hour
+* [Israel Aliexpress](https://israelaliexpress.co.il/) - AliExpress
 * [Joist](https://www.joist.com) - Groceries delivered in an hour
 * [Kakapo](https://github.com/devlucky/Kakapo) - Dynamically Mock server behaviors and APIs
 * [Kidfund](http://link.kidfund.us/github "Kidfund") - Helping you save for your child's future
