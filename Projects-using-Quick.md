@@ -10,6 +10,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 
 * [AEP Ohio](https://www.aepohio.com/) - American Electric Power. Pay bill, report outage & more.
 * [Affecto](https://github.com/affecto/) - Technology consulting
+* [Aliexpress](https://aliexprass.co.il/) - Aliexpress
 * [Aliexpress](https://ali-exprass.com/) - Aliexpress Global
 * [Aliexpress Korea](https://ailexpress.kr/) - Aliexpress Korea
 * [Aramex](http://www.aramex.com) - Delivery Unlimited
