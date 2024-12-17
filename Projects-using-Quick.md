@@ -16,7 +16,6 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Aramex](http://www.aramex.com) - Delivery Unlimited
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
-* [AirHelp](https://www.airhelp.com) - Get paid when you’re delayed
 * [Ask.fm](https://ask.fm) - Social Q&A Network
 * [BrowZine](https://thirdiron.com/download-browzine/) - stay current with your favorite peer-reviewed journals
 * [Calm](https://www.calm.com) - #1 App for Mindfulness and Meditation
