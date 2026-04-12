@@ -15,6 +15,8 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [Aliexpress](https://ali-exprass.com/) - Aliexpress Global
 * [Aliexpress Korea](https://ailexpress.kr/) - Aliexpress Korea
 * [Alin Cosmetics](https://www.alincosmetics.com/) - Alin Cosmetics
+* [AliExpress България](https://www.alxbg.com/) - AliExpress България
+* [AliExpress Deutschland](https://www.alxde.com/) - AliExpress Deutschland
 * [Aramex](http://www.aramex.com) - Delivery Unlimited
 * [Artsy Eidolon](https://github.com/artsy/eidolon) - The Artsy Auction Kiosk App
 * [Artsy Eigen](https://github.com/artsy/eigen) - The Art World in Your Pocket
