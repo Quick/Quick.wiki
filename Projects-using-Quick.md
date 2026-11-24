@@ -84,6 +84,7 @@ Does your organization or project use Quick and Nimble? If yes, please add your 
 * [StopDelay](https://stopdelay.com/) - Claim up to $700 in compensation for late and cancelled flights
 * [SwiftGift](https://github.com/swiftgift) - Send real gifts to phone numbers!
 * [Swinject](https://github.com/Swinject/Swinject) - Dependency injection framework for Swift
+* [Spabansko](https://spabansko.com) - Spa Bansko | Bansko Guide 
 * [theScore](http://mobile.thescore.com) - Sports and eSports Apps
 * [Treatwell](https://www.treatwell.co.uk) - Biggest online marketplace for beauty, hair, wellness and salon treatments in Europe.
 * [Treble](https://www.treble.fm) - We connect musicians.
